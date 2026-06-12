@@ -4,8 +4,8 @@ A full-stack web application for team task management with role-based access con
 
 ## Live Demo
 
-**Live URL:** [Deployed on Railway]  
-**GitHub Repo:** [Your GitHub URL]
+**Live URL:** [https://web-production-edec7.up.railway.app]  
+**GitHub Repo:** [https://github.com/HrishabhGupta123/team-task-manager-repository]
 
 ## Features
 
